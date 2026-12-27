@@ -11,8 +11,6 @@
 ![Verilog](https://img.shields.io/badge/Verilog-RTL%20Design-0d1017?style=for-the-badge&labelColor=d4a843&logoColor=0d1017&logo=intel)
 ![FPGA](https://img.shields.io/badge/FPGA-Hardware%20Accel-0d1017?style=for-the-badge&labelColor=d4a843&logoColor=0d1017&logo=xilinx)
 ![Crypto](https://img.shields.io/badge/Crypto-ML--KEM%20/%20PQC-0d1017?style=for-the-badge&labelColor=d4a843&logoColor=0d1017&logo=letsencrypt)
-[![Portfolio](https://img.shields.io/badge/Portfolio-bassel1000.github.io-0d1017?style=for-the-badge&labelColor=d4a843&logoColor=0d1017&logo=google-chrome)](https://bassel1000.github.io/)
-
 <br />
 
 <picture>
@@ -160,12 +158,10 @@ Distributed under the MIT License. See `LICENSE` for more information.
 
 <div align="center">
 
-<a href="https://bassel1000.github.io/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/footer-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./.github/assets/footer-light.svg" />
-    <img alt="Crafted in Egypt · bassel1000.github.io" src="./.github/assets/footer-dark.svg" width="100%" />
+<picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/footer-dark.svg?v=4" />
+    <source media="(prefers-color-scheme: light)" srcset="./.github/assets/footer-light.svg?v=4" />
+    <img alt="Crafted in Egypt" src="./.github/assets/footer-dark.svg?v=4" width="100%" />
   </picture>
-</a>
 
 </div>
